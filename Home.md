@@ -13,3 +13,4 @@ Welcome to the luna wiki!
 * [Exceptions](exception)
 * [Typedefs](typedef)
 * [Tests](test)
+* [License](license)
